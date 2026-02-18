@@ -4,6 +4,8 @@ Repositório com exercícios práticos de estruturas condicionais (if/elif/else)
 
 ## 🚀 Como executar
 ```bash
+git clone https://github.com/renanpchaves/pratica_condicionais
+cd pratica_condicionais
 python nome_do_arquivo.py
 ```
 
